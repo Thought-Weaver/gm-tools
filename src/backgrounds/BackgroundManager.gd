@@ -1,15 +1,18 @@
 extends Control
 
+# TODO: Might be good to add some shaders or particle effects for effects on the
+# images when I'm showing them on the screen behind me?
+
 # -----------------------------------------------------------------------------
 # OVERVIEW
 # -----------------------------------------------------------------------------
 
-# There are a few goals for the background manager:
+# The background manager can:
 #
-# 1. It should be able to display a gallery of images pulled from /backgrounds/
-# 2. It should manage a second window that can display in fullscreen
-# 3. When double pressing a gallery image, it should update the second window
-# 4. It should be able to handle sub-folders, like the audio manager
+# 1. Display a gallery of images pulled from /backgrounds/
+# 2. Manage a second window that can display in fullscreen
+# 3. After double pressing a gallery image, update the second window to match
+# 4. Handle sub-folders, like the audio manager
 
 # -----------------------------------------------------------------------------
 # CONSTANTS
